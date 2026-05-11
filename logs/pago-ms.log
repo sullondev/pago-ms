@@ -1,0 +1,1074 @@
+2026-05-11 03:34:53.896 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Group coordinator localhost:19092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-05-11 03:34:56.042 [] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Thread starvation or clock leap detected (housekeeper delta=5h1m16s845ms761탎900ns).
+2026-05-11 03:35:00.862 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Discovered group coordinator localhost:19092 (id: 2147483646 rack: null)
+2026-05-11 06:05:16.046 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Group coordinator localhost:19092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-05-11 06:05:16.195 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Discovered group coordinator localhost:19092 (id: 2147483646 rack: null)
+2026-05-11 06:05:25.606 [] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Thread starvation or clock leap detected (housekeeper delta=2h30m29s642ms751탎500ns).
+2026-05-11 06:06:36.867 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 06:06:57.708 [] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 444 ms
+2026-05-11 06:11:36.884 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 06:16:36.934 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 06:21:36.960 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 06:26:36.987 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 06:40:29.701 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Group coordinator localhost:19092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-05-11 06:40:29.871 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Discovered group coordinator localhost:19092 (id: 2147483646 rack: null)
+2026-05-11 06:40:32.470 [] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Thread starvation or clock leap detected (housekeeper delta=14m6s447ms997탎400ns).
+2026-05-11 06:45:24.416 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 06:46:59.133 [] INFO  c.n.d.s.t.d.RedirectingEurekaHttpClient - Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:7081/eureka/} exception=I/O error on PUT request for "http://localhost:7081/eureka/apps/PAGO-MS/host.docker.internal:pago-ms:19061": Connect to http://localhost:7081 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on PUT request for "http://localhost:7081/eureka/apps/PAGO-MS/host.docker.internal:pago-ms:19061": Connect to http://localhost:7081 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.sendHeartBeat(RestTemplateEurekaHttpClient.java:119)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:91)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.DiscoveryClient.renew(DiscoveryClient.java:845)
+	at com.netflix.discovery.DiscoveryClient$HeartbeatThread.run(DiscoveryClient.java:1403)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:7081 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:226)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:168)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:88)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 19 more
+
+2026-05-11 06:46:59.133 [] INFO  c.n.d.s.t.d.RedirectingEurekaHttpClient - Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:7081/eureka/} exception=I/O error on GET request for "http://localhost:7081/eureka/apps/delta": Connect to http://localhost:7081 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:7081/eureka/apps/delta": Connect to http://localhost:7081 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.getApplicationsInternal(RestTemplateEurekaHttpClient.java:174)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.getDelta(RestTemplateEurekaHttpClient.java:186)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:91)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.DiscoveryClient.getAndUpdateDelta(DiscoveryClient.java:1080)
+	at com.netflix.discovery.DiscoveryClient.fetchRegistry(DiscoveryClient.java:963)
+	at com.netflix.discovery.DiscoveryClient.refreshRegistry(DiscoveryClient.java:1474)
+	at com.netflix.discovery.DiscoveryClient$CacheRefreshThread.run(DiscoveryClient.java:1442)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:7081 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:226)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:168)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:88)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 22 more
+
+2026-05-11 06:46:59.137 [] WARN  c.n.d.s.t.d.RetryableEurekaHttpClient - Request execution failed with message: I/O error on GET request for "http://localhost:7081/eureka/apps/delta": Connect to http://localhost:7081 failed: Connection refused: getsockopt
+2026-05-11 06:46:59.137 [] WARN  c.n.d.s.t.d.RetryableEurekaHttpClient - Request execution failed with message: I/O error on PUT request for "http://localhost:7081/eureka/apps/PAGO-MS/host.docker.internal:pago-ms:19061": Connect to http://localhost:7081 failed: Connection refused: getsockopt
+2026-05-11 06:46:59.265 [] INFO  c.n.d.s.t.d.RedirectingEurekaHttpClient - Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:7081/eureka/}, exception=I/O error on GET request for "http://localhost:7081/eureka/apps/delta": Connect to http://localhost:7081 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:7081/eureka/apps/delta": Connect to http://localhost:7081 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.getApplicationsInternal(RestTemplateEurekaHttpClient.java:174)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.getDelta(RestTemplateEurekaHttpClient.java:186)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.DiscoveryClient.getAndUpdateDelta(DiscoveryClient.java:1080)
+	at com.netflix.discovery.DiscoveryClient.fetchRegistry(DiscoveryClient.java:963)
+	at com.netflix.discovery.DiscoveryClient.refreshRegistry(DiscoveryClient.java:1474)
+	at com.netflix.discovery.DiscoveryClient$CacheRefreshThread.run(DiscoveryClient.java:1442)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:7081 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:226)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:168)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:88)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 23 more
+
+2026-05-11 06:46:59.265 [] INFO  c.n.d.s.t.d.RedirectingEurekaHttpClient - Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:7081/eureka/}, exception=I/O error on PUT request for "http://localhost:7081/eureka/apps/PAGO-MS/host.docker.internal:pago-ms:19061": Connect to http://localhost:7081 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on PUT request for "http://localhost:7081/eureka/apps/PAGO-MS/host.docker.internal:pago-ms:19061": Connect to http://localhost:7081 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.sendHeartBeat(RestTemplateEurekaHttpClient.java:119)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.DiscoveryClient.renew(DiscoveryClient.java:845)
+	at com.netflix.discovery.DiscoveryClient$HeartbeatThread.run(DiscoveryClient.java:1403)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:7081 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:226)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:168)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:88)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 20 more
+
+2026-05-11 06:46:59.265 [] WARN  c.n.d.s.t.d.RetryableEurekaHttpClient - Request execution failed with message: I/O error on GET request for "http://localhost:7081/eureka/apps/delta": Connect to http://localhost:7081 failed: Connection refused: getsockopt
+2026-05-11 06:46:59.265 [] WARN  c.n.d.s.t.d.RetryableEurekaHttpClient - Request execution failed with message: I/O error on PUT request for "http://localhost:7081/eureka/apps/PAGO-MS/host.docker.internal:pago-ms:19061": Connect to http://localhost:7081 failed: Connection refused: getsockopt
+2026-05-11 06:46:59.271 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/host.docker.internal:pago-ms:19061 - was unable to refresh its cache! This periodic background refresh will be retried in 30 seconds. status = Cannot execute request on any known server stacktrace = com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.DiscoveryClient.getAndUpdateDelta(DiscoveryClient.java:1080)
+	at com.netflix.discovery.DiscoveryClient.fetchRegistry(DiscoveryClient.java:963)
+	at com.netflix.discovery.DiscoveryClient.refreshRegistry(DiscoveryClient.java:1474)
+	at com.netflix.discovery.DiscoveryClient$CacheRefreshThread.run(DiscoveryClient.java:1442)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2026-05-11 06:46:59.271 [] ERROR c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/host.docker.internal:pago-ms:19061 - was unable to send heartbeat!
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.DiscoveryClient.renew(DiscoveryClient.java:845)
+	at com.netflix.discovery.DiscoveryClient$HeartbeatThread.run(DiscoveryClient.java:1403)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-05-11 06:47:29.681 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/host.docker.internal:pago-ms:19061 - Re-registering apps/PAGO-MS
+2026-05-11 06:47:29.682 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/host.docker.internal:pago-ms:19061: registering service...
+2026-05-11 06:47:29.730 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/host.docker.internal:pago-ms:19061 - registration status: 204
+2026-05-11 06:47:59.350 [] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-05-11 06:47:59.351 [] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-05-11 06:47:59.352 [] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-05-11 06:47:59.352 [] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-05-11 06:47:59.353 [] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-05-11 06:47:59.353 [] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: false
+2026-05-11 06:47:59.354 [] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-05-11 06:47:59.386 [] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-05-11 06:50:24.453 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 06:55:24.475 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 07:02:33.374 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Group coordinator localhost:19092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 07:02:33.381 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:19092 (id: 2147483646 rack: null)
+2026-05-11 07:02:33.425 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 07:02:34.165 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 07:02:34.446 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Discovered group coordinator localhost:19092 (id: 2147483646 rack: null)
+2026-05-11 07:02:42.447 [] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Thread starvation or clock leap detected (housekeeper delta=2m39s608ms182탎900ns).
+2026-05-11 07:07:34.218 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 07:12:34.244 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 07:17:34.260 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 07:22:34.283 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 07:27:34.309 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 07:32:34.321 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 07:45:52.350 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Group coordinator localhost:19092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 07:45:52.364 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:19092 (id: 2147483646 rack: null)
+2026-05-11 07:45:52.513 [] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Thread starvation or clock leap detected (housekeeper delta=13m9s412ms165탎400ns).
+2026-05-11 07:45:53.467 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Discovered group coordinator localhost:19092 (id: 2147483646 rack: null)
+2026-05-11 07:50:34.469 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 07:55:34.504 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:00:34.533 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:05:34.557 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:10:34.599 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:15:34.618 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:20:34.631 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:25:34.653 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:30:34.675 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:35:34.690 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:40:34.711 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:45:34.722 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:50:34.733 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 08:55:34.762 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:00:34.787 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:03:11.733 [] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application PAGO-MS with eureka with status DOWN
+2026-05-11 09:03:11.738 [] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1778508191737, current=DOWN, previous=UP]
+2026-05-11 09:03:11.743 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/host.docker.internal:pago-ms:19061: registering service...
+2026-05-11 09:03:11.890 [] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Revoke previously assigned partitions orden-eventos-0
+2026-05-11 09:03:11.893 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/host.docker.internal:pago-ms:19061 - registration status: 204
+2026-05-11 09:03:11.901 [] INFO  o.s.k.l.KafkaMessageListenerContainer - pago-ms-group: partitions revoked: [orden-eventos-0]
+2026-05-11 09:03:11.919 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Member consumer-pago-ms-group-5-c5997506-4793-4320-b010-5ce5e70f17bc sending LeaveGroup request to coordinator localhost:19092 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-05-11 09:03:11.926 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-05-11 09:03:11.927 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Request joining group due to: consumer pro-actively leaving the group
+2026-05-11 09:03:11.929 [] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Unsubscribed all topics or patterns and assigned partitions
+2026-05-11 09:03:11.943 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-05-11 09:03:11.944 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-5, groupId=pago-ms-group] Request joining group due to: consumer pro-actively leaving the group
+2026-05-11 09:03:12.701 [] INFO  o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2026-05-11 09:03:12.702 [] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-05-11 09:03:12.703 [] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-05-11 09:03:12.703 [] INFO  o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2026-05-11 09:03:12.752 [] INFO  o.a.kafka.common.utils.AppInfoParser - App info kafka.consumer for consumer-pago-ms-group-5 unregistered
+2026-05-11 09:03:12.759 [] INFO  o.s.k.l.KafkaMessageListenerContainer - pago-ms-group: Consumer stopped
+2026-05-11 09:03:12.785 [] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-11 09:03:13.294 [] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-05-11 09:03:13.389 [] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-11 09:03:13.456 [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown initiated...
+2026-05-11 09:03:13.469 [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown completed.
+2026-05-11 09:03:13.480 [] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-05-11 09:03:16.502 [] INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-05-11 09:03:16.533 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/host.docker.internal:pago-ms:19061 - deregister  status: 200
+2026-05-11 09:03:16.538 [] INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-05-11 09:17:19.437 [] INFO  com.upeu.pagoms.PagoMsApplication - Starting PagoMsApplication using Java 17.0.18 with PID 31200 (C:\ms1\ProyectosMS2026\services\pago-ms\target\classes started by IBM in C:\ms1\ProyectosMS2026\services\pago-ms)
+2026-05-11 09:17:19.451 [] DEBUG com.upeu.pagoms.PagoMsApplication - Running with Spring Boot v3.5.13, Spring v6.2.17
+2026-05-11 09:17:19.458 [] INFO  com.upeu.pagoms.PagoMsApplication - The following 1 profile is active: "dev"
+2026-05-11 09:17:19.665 [] INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:7071
+2026-05-11 09:17:19.672 [] INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=pago-ms, profiles=[default], label=null, version=null, state=null
+2026-05-11 09:17:19.677 [] INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:7071
+2026-05-11 09:17:19.680 [] INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=pago-ms, profiles=[dev], label=null, version=null, state=null
+2026-05-11 09:17:19.691 [] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-11 09:17:19.693 [] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-11 09:17:26.992 [] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-11 09:17:27.631 [] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 599 ms. Found 1 JPA repository interface.
+2026-05-11 09:17:28.935 [] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=88d0dcfc-ec9f-36c2-8c28-ab0fad5e8bd3
+2026-05-11 09:17:31.552 [] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 19061 (http)
+2026-05-11 09:17:31.616 [] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-19061"]
+2026-05-11 09:17:31.625 [] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-11 09:17:31.631 [] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-05-11 09:17:32.049 [] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-05-11 09:17:32.057 [] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 12359 ms
+2026-05-11 09:17:35.094 [] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-11 09:17:35.228 [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-11 09:17:39.494 [] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@94c734b
+2026-05-11 09:17:39.502 [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-11 09:17:44.751 [] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-11 09:17:46.154 [] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-11 09:17:49.954 [] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2026-05-11 09:17:50.656 [] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2026-05-11 09:17:50.849 [] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-05-11 09:17:50.872 [] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 4 endpoints beneath base path '/actuator'
+2026-05-11 09:17:51.310 [] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-05-11 09:17:51.407 [] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-05-11 09:17:51.419 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:17:51.463 [] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-05-11 09:17:51.464 [] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-05-11 09:17:51.465 [] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-05-11 09:17:51.466 [] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-05-11 09:17:51.466 [] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-05-11 09:17:51.467 [] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-05-11 09:17:51.468 [] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-05-11 09:17:53.030 [] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-05-11 09:17:53.039 [] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-05-11 09:17:53.049 [] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-05-11 09:17:53.060 [] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1778509073059 with initial instances count: 1
+2026-05-11 09:17:53.088 [] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application PAGO-MS with eureka with status UP
+2026-05-11 09:17:53.093 [] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1778509073093, current=UP, previous=STARTING]
+2026-05-11 09:17:53.104 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/pago-ms:19061: registering service...
+2026-05-11 09:17:53.106 [] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-19061"]
+2026-05-11 09:17:53.238 [] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 19061 (http) with context path '/'
+2026-05-11 09:17:53.242 [] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 19061
+2026-05-11 09:17:53.309 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/pago-ms:19061 - registration status: 204
+2026-05-11 09:17:54.113 [] INFO  o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:41092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-pago-ms-group-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = pago-ms-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.springframework.kafka.support.serializer.ErrorHandlingDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.springframework.kafka.support.serializer.ErrorHandlingDeserializer
+
+2026-05-11 09:17:54.528 [] INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2026-05-11 09:17:55.993 [] INFO  o.a.k.c.consumer.ConsumerConfig - These configurations '[spring.json.trusted.packages, spring.json.value.default.type, spring.json.use.type.headers, spring.deserializer.value.delegate.class, spring.deserializer.key.delegate.class]' were supplied but are not used yet.
+2026-05-11 09:17:56.013 [] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.2
+2026-05-11 09:17:56.021 [] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: 5e9866f43ab8e7e4
+2026-05-11 09:17:56.026 [] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1778509076003
+2026-05-11 09:17:56.064 [] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Subscribed to topic(s): orden-eventos
+2026-05-11 09:17:56.336 [] INFO  com.upeu.pagoms.PagoMsApplication - Started PagoMsApplication in 43.231 seconds (process running for 46.876)
+2026-05-11 09:17:56.414 [] WARN  o.s.c.events.SpringDocAppInitializer - SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-11 09:17:56.417 [] WARN  o.s.c.events.SpringDocAppInitializer - SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-11 09:17:58.655 [] WARN  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] The metadata response from the cluster reported a recoverable issue with correlation id 2 : {orden-eventos=UNKNOWN_TOPIC_OR_PARTITION}
+2026-05-11 09:17:58.664 [] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-05-11 09:17:58.864 [] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-11 09:17:58.867 [] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-05-11 09:17:58.874 [] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 7 ms
+2026-05-11 09:17:58.897 [] WARN  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] The metadata response from the cluster reported a recoverable issue with correlation id 5 : {orden-eventos=UNKNOWN_TOPIC_OR_PARTITION}
+2026-05-11 09:17:59.769 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:17:59.774 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:17:59.872 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:17:59.873 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:17:59.873 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:17:59.875 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:17:59.904 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:17:59.906 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:17:59.907 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.081 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.086 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:00.088 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:00.122 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.122 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.123 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:00.123 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:00.199 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.202 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:00.205 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:00.262 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.262 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.263 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:00.264 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:00.278 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.278 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.278 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.378 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.381 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:00.382 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:00.434 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.434 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.436 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:00.440 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:00.470 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.471 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.473 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.591 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.593 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:00.595 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:00.614 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.616 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.617 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:00.617 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:00.629 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.629 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.629 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.746 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.749 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:00.751 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:00.770 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.771 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.772 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:00.772 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:00.784 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.786 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.786 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.909 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.912 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:00.914 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:00.937 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.937 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.938 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:00.939 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:00.960 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:00.962 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:00.963 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.064 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.066 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:01.068 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:01.087 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.087 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.087 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:01.088 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:01.107 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.108 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.109 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.189 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.192 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:01.195 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:01.211 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.211 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.212 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:01.212 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:01.237 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.238 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.239 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.363 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.366 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:01.368 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:01.385 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.386 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.387 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:01.387 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:01.398 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.399 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.399 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.491 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.494 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:01.496 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:01.510 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.510 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.511 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:01.511 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:01.524 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.525 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.525 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.647 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.651 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:01.654 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:01.670 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.671 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.671 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:01.672 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:01.685 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.686 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.687 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.818 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.823 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:01.826 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:01.852 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.854 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.855 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:01.856 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:01.886 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:01.887 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:01.888 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.028 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.031 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:02.036 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:02.108 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:02.109 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.109 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:02.111 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:02.140 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.144 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:02.145 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.287 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.290 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:02.291 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:02.335 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:02.335 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.336 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:02.336 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:02.387 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.391 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:02.393 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:02.465 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:02.466 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.467 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:02.468 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:02.511 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.513 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:02.514 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.633 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.635 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:02.639 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:02.709 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:02.713 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.715 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:02.716 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:02.770 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.773 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:02.776 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:02.828 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:02.829 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.829 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:02.830 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:02.859 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.860 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:02.860 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.979 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:02.981 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:02.983 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:03.031 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:03.031 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.034 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:03.037 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:03.099 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.101 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:03.104 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:03.173 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:03.173 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.174 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:03.177 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:03.209 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.210 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:03.213 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.351 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.352 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:03.356 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:03.423 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:03.427 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.429 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:03.432 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:03.460 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.462 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:03.466 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.615 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.619 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:03.620 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:03.704 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:03.705 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.706 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:03.706 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:03.753 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.757 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:03.759 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.916 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:03.920 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:03.923 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:04.189 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:04.195 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:04.196 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:04.197 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:04.245 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:04.245 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:04.245 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:04.391 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:04.393 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:04.395 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:04.502 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:04.505 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:04.512 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:04.515 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:04.542 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:04.544 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:04.545 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:04.719 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:04.722 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:04.722 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:05.685 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:05.685 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:05.685 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:05.686 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:05.701 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:05.702 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:05.702 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:05.813 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:05.816 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:05.817 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:05.831 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:05.831 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:05.834 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:05.834 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:05.841 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:05.841 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:05.842 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:05.961 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:05.963 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:05.965 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:05.989 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:05.989 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:05.990 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:05.990 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:06.015 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.016 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.017 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.131 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.134 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:06.135 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:06.171 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.172 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.172 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:06.173 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:06.186 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.187 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.187 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.198 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.198 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.198 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.321 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.325 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:06.327 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:06.345 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.346 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.346 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:06.347 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:06.358 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.359 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.359 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.491 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.493 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:06.494 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:06.518 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.520 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.520 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:06.522 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:06.550 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.552 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.555 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.670 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.673 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:06.682 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:06.759 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.761 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.764 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:06.767 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:06.773 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.773 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.774 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.900 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.904 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:06.906 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:06.945 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.946 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.950 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:06.950 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:06.975 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:06.977 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:06.977 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.085 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.087 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:07.089 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:07.117 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.118 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.118 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:07.118 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:07.128 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.128 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.130 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.266 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.268 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:07.269 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:07.298 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.299 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.300 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:07.300 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:07.312 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.314 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.314 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.429 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.431 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:07.434 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:07.463 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.463 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.463 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:07.464 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:07.503 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.503 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.503 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.617 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.620 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:07.621 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:07.641 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.641 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.642 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:07.643 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:07.671 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.672 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.673 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.768 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.771 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:07.772 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:07.808 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.809 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.810 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:07.810 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:07.826 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.826 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.827 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.938 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.939 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:07.941 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:07.961 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.961 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.961 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:07.962 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:07.971 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:07.972 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:07.972 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:08.083 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:08.085 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:08.086 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:08.120 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:08.120 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:08.120 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-05-11 09:18:08.121 [] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Client requested disconnect from node 2147483646
+2026-05-11 09:18:08.130 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:08.130 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Group coordinator localhost:41092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-05-11 09:18:08.131 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Requesting disconnect from last known coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:08.252 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Discovered group coordinator localhost:41092 (id: 2147483646 rack: null)
+2026-05-11 09:18:08.255 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-05-11 09:18:08.255 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:08.431 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: need to re-join with the given member-id: consumer-pago-ms-group-1-4cac34d3-a4ba-491c-8e56-c0fafb605298
+2026-05-11 09:18:08.432 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] (Re-)joining group
+2026-05-11 09:18:08.678 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Successfully joined group with generation Generation{generationId=1, memberId='consumer-pago-ms-group-1-4cac34d3-a4ba-491c-8e56-c0fafb605298', protocol='range'}
+2026-05-11 09:18:08.702 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Finished assignment for group at generation 1: {consumer-pago-ms-group-1-4cac34d3-a4ba-491c-8e56-c0fafb605298=Assignment(partitions=[orden-eventos-0])}
+2026-05-11 09:18:08.736 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Successfully synced group in generation Generation{generationId=1, memberId='consumer-pago-ms-group-1-4cac34d3-a4ba-491c-8e56-c0fafb605298', protocol='range'}
+2026-05-11 09:18:08.737 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Notifying assignor about the new Assignment(partitions=[orden-eventos-0])
+2026-05-11 09:18:08.746 [] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Adding newly assigned partitions: orden-eventos-0
+2026-05-11 09:18:08.802 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Found no committed offset for partition orden-eventos-0
+2026-05-11 09:18:08.883 [] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Resetting offset for partition orden-eventos-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:41092 (id: 1 rack: null)], epoch=0}}.
+2026-05-11 09:18:08.887 [] INFO  o.s.k.l.KafkaMessageListenerContainer - pago-ms-group: partitions assigned: [orden-eventos-0]
+2026-05-11 09:22:51.481 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:27:53.721 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:28:00.625 [] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 636 ms
+2026-05-11 09:32:35.492 [] INFO  c.u.pagoms.servicio.ConsumidorPago - service=pago-ms component=consumer topic=orden-eventos groupId=pago-ms-group eventType=orden.creada ordenId=3 timestamp=1778509951239 processedAt=1778509955492 latencyMs=4253 status=consumed
+2026-05-11 09:32:36.238 [] INFO  o.a.k.c.producer.ProducerConfig - ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:41092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = pago-ms-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.springframework.kafka.support.serializer.JsonSerializer
+
+2026-05-11 09:32:36.254 [] INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2026-05-11 09:32:36.321 [] INFO  o.a.k.clients.producer.KafkaProducer - [Producer clientId=pago-ms-producer-1] Instantiated an idempotent producer.
+2026-05-11 09:32:36.429 [] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.2
+2026-05-11 09:32:36.431 [] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: 5e9866f43ab8e7e4
+2026-05-11 09:32:36.431 [] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1778509956429
+2026-05-11 09:32:36.509 [] WARN  o.apache.kafka.clients.NetworkClient - [Producer clientId=pago-ms-producer-1] The metadata response from the cluster reported a recoverable issue with correlation id 1 : {pago-eventos=UNKNOWN_TOPIC_OR_PARTITION}
+2026-05-11 09:32:36.509 [] INFO  org.apache.kafka.clients.Metadata - [Producer clientId=pago-ms-producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-05-11 09:32:36.512 [] INFO  o.a.k.c.p.i.TransactionManager - [Producer clientId=pago-ms-producer-1] ProducerId set to 1 with epoch 0
+2026-05-11 09:32:36.680 [] INFO  c.u.pagoms.servicio.ConsumidorPago - service=pago-ms component=processor ordenId=3 estadoPago=RECHAZADO status=processed
+2026-05-11 09:32:36.806 [] INFO  c.upeu.pagoms.servicio.ProductorPago - service=pago-ms component=producer topic=pago-eventos partition=0 offset=0 eventType=pago.rechazado ordenId=3 timestamp=1778509956175 status=published
+2026-05-11 09:32:53.736 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:37:53.753 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:42:53.776 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:47:53.798 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:52:53.830 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 09:57:53.847 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 10:02:53.871 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 10:07:53.913 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 10:12:55.292 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 10:17:55.350 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 10:22:55.405 [] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-11 10:24:19.659 [] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application PAGO-MS with eureka with status DOWN
+2026-05-11 10:24:19.694 [] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1778513059694, current=DOWN, previous=UP]
+2026-05-11 10:24:19.704 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/pago-ms:19061: registering service...
+2026-05-11 10:24:20.176 [] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAGO-MS/pago-ms:19061 - registration status: 204
+2026-05-11 10:24:20.353 [] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Revoke previously assigned partitions orden-eventos-0
+2026-05-11 10:24:20.375 [] INFO  o.s.k.l.KafkaMessageListenerContainer - pago-ms-group: partitions revoked: [orden-eventos-0]
+2026-05-11 10:24:20.386 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Member consumer-pago-ms-group-1-4cac34d3-a4ba-491c-8e56-c0fafb605298 sending LeaveGroup request to coordinator localhost:41092 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-05-11 10:24:20.418 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-05-11 10:24:20.421 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: consumer pro-actively leaving the group
+2026-05-11 10:24:20.423 [] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Unsubscribed all topics or patterns and assigned partitions
+2026-05-11 10:24:20.534 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-05-11 10:24:20.535 [] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-pago-ms-group-1, groupId=pago-ms-group] Request joining group due to: consumer pro-actively leaving the group
+2026-05-11 10:24:21.919 [] INFO  o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2026-05-11 10:24:21.921 [] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-05-11 10:24:21.922 [] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-05-11 10:24:21.924 [] INFO  o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2026-05-11 10:24:22.030 [] INFO  o.a.kafka.common.utils.AppInfoParser - App info kafka.consumer for consumer-pago-ms-group-1 unregistered
+2026-05-11 10:24:22.044 [] INFO  o.s.k.l.KafkaMessageListenerContainer - pago-ms-group: Consumer stopped
+2026-05-11 10:24:22.098 [] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-11 10:24:22.723 [] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-05-11 10:24:22.755 [] INFO  o.a.k.clients.producer.KafkaProducer - [Producer clientId=pago-ms-producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2026-05-11 10:24:22.794 [] INFO  o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2026-05-11 10:24:22.794 [] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-05-11 10:24:22.795 [] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-05-11 10:24:22.795 [] INFO  o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2026-05-11 10:24:22.800 [] INFO  o.a.kafka.common.utils.AppInfoParser - App info kafka.producer for pago-ms-producer-1 unregistered
+2026-05-11 10:24:22.908 [] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-11 10:24:23.078 [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-05-11 10:24:23.112 [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-05-11 10:24:23.122 [] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
